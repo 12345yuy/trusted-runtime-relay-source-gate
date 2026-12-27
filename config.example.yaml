@@ -1,0 +1,7 @@
+# Example observation shape only. Never commit real endpoints, accounts,
+# environment ids, or credentials; keep your real observation.json local
+# (it is gitignored).
+direct_probe_status: 403        # integer HTTP status, or null if unprobed
+relay_probe_status: 200         # integer HTTP status, or null if unprobed
+gift_quota_deducted_on_relay: true   # true / false / null (unverified)
+source_governance_known: true   # informational only
